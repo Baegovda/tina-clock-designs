@@ -20,7 +20,11 @@
       "thumb": "designs/design-1796727641/thumb.raw",
       "thumb_png": "designs/design-1796727641/thumb.png",
       "sha256": "30e9e1c473326db46c64451ea3195f09108afe8dd089125ede568714feb5af70",
-      "size": 72
+      "size": 72,
+      "bg_png": "designs/design-1796727641/bg.png",
+      "bg": "designs/design-1796727641/bg.raw",
+      "bg_sha256": "27d91a5324960926a2520dd6c996c7d58afd4a34a6f30c178e5c263ec81516b3",
+      "bg_size": 2048012
     }
   ]
 }
