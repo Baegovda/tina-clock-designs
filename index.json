@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "current": "design-1796720373",
+  "current": "design-1796727641",
   "items": [
     {
       "id": "design-1796720373",
@@ -11,6 +11,16 @@
       "thumb_png": "designs/design-1796720373/thumb.png",
       "sha256": "1a46685ce965d1f3df57119177ed6e34de036ac3d3efca22b6cf7d29e681fd9d",
       "size": 32
+    },
+    {
+      "id": "design-1796727641",
+      "name": "시험: 지금 시계 모양",
+      "updated": 1796727641,
+      "design": "designs/design-1796727641/design.bin",
+      "thumb": "designs/design-1796727641/thumb.raw",
+      "thumb_png": "designs/design-1796727641/thumb.png",
+      "sha256": "30e9e1c473326db46c64451ea3195f09108afe8dd089125ede568714feb5af70",
+      "size": 72
     }
   ]
 }
